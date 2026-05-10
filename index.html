@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azizbek To'raqulov | Full Stack Developer & ML Engineer</title>
+  <meta name="description" content="Azizbek To'raqulov — Full Stack Developer, ML/Data Science, UI/UX Designer.">
+  <meta name="author" content="Azizbek To'raqulov">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" style="position:fixed;inset:0;background:#0f0f0f;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;transition:opacity .5s,visibility .5s;">
+  <div style="font-size:1.8rem;font-weight:700;color:#a78bfa;">AT</div>
+  <div style="width:200px;height:2px;background:rgba(255,255,255,.06);border-radius:99px;overflow:hidden;"><div id="ld-fill" style="height:100%;width:0%;background:#a78bfa;border-radius:99px;transition:width .1s;"></div></div>
+  <div id="ld-pct" style="font-family:'JetBrains Mono',monospace;font-size:.65rem;color:#71717a;letter-spacing:.2em;">0%</div>
+</div>
+<style>#loader.hide{opacity:0;visibility:hidden;pointer-events:none}</style>
+
+<!-- MOBILE MENU -->
+<div id="mob">
+  <button id="mob-x"><i class="fas fa-times"></i></button>
+  <a href="#hero" class="mob-link" onclick="closeMob()">Bosh sahifa</a>
+  <a href="#about" class="mob-link" onclick="closeMob()">Men haqimda</a>
+  <a href="#skills" class="mob-link" onclick="closeMob()">Texnologiyalar</a>
+  <a href="#projects" class="mob-link" onclick="closeMob()">Loyihalar</a>
+  <a href="#services" class="mob-link" onclick="closeMob()">Xizmatlar</a>
+  <a href="#contact" class="mob-link" onclick="closeMob()">Bog'lanish</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-in">
+    <a href="#hero" class="nav-logo">azizbek<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">Men haqimda</a></li>
+      <li><a href="#skills">Texnologiyalar</a></li>
+      <li><a href="#projects">Loyihalar</a></li>
+      <li><a href="#services">Xizmatlar</a></li>
+      <li><a href="#contact">Bog'lanish</a></li>
+    </ul>
+    <button id="burger"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div>
+    <div class="hero-sub-top rv">PORTFOLIO 2025</div>
+    <h1 class="hero-title rv">Azizbek <span class="accent">To'raqulov</span></h1>
+    <p class="hero-sub rv">Full Stack Developer • ML Engineer</p>
+    <div class="hero-typing rv"><span id="tw"></span><span class="tw-cur"></span></div>
+    <div class="hero-btns rv">
+      <a href="#projects" class="btn btn-fill">Loyihalar <i class="fas fa-arrow-right"></i></a>
+      <a href="#contact" class="btn btn-out">Bog'lanish</a>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>SCROLL</span><div class="scroll-line"></div></div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="rv-l">
+        <div class="avatar"><img src="programing.jpg" alt="Azizbek To'raqulov"></div>
+      </div>
+      <div class="rv-r">
+        <div class="sec-label">// MEN HAQIMDA</div>
+        <h2 class="sec-title">Kim men?</h2>
+        <div class="sec-line"></div>
+        <p class="about-text">Men <strong>Azizbek To'raqulov</strong> — Full Stack Developer va ML/Data Science mutaxassisi. Zamonaviy texnologiyalar yordamida foydalanuvchilarga ajoyib digital tajriba va sun'iy intellekt yechimlari yarataman.</p>
+        <div class="stats-row">
+          <div class="stat-card"><div class="stat-num" data-to="3" data-suffix="+">0</div><div class="stat-lbl">Yillik tajriba</div></div>
+          <div class="stat-card"><div class="stat-num" data-to="50" data-suffix="+">0</div><div class="stat-lbl">Loyihalar</div></div>
+          <div class="stat-card"><div class="stat-num" data-to="20" data-suffix="+">0</div><div class="stat-lbl">Mijozlar</div></div>
+        </div>
+        <div class="sk-bar"><div class="sk-bar-top"><span>Frontend</span><span class="sk-bar-pct">95%</span></div><div class="sk-bar-track"><div class="sk-bar-fill" data-w="95"></div></div></div>
+        <div class="sk-bar"><div class="sk-bar-top"><span>Backend</span><span class="sk-bar-pct">80%</span></div><div class="sk-bar-track"><div class="sk-bar-fill" data-w="80"></div></div></div>
+        <div class="sk-bar"><div class="sk-bar-top"><span>ML / Data Science</span><span class="sk-bar-pct">85%</span></div><div class="sk-bar-track"><div class="sk-bar-fill" data-w="85"></div></div></div>
+        <div class="sk-bar"><div class="sk-bar-top"><span>UI/UX Design</span><span class="sk-bar-pct">75%</span></div><div class="sk-bar-track"><div class="sk-bar-fill" data-w="75"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <div style="text-align:center" class="rv">
+      <div class="sec-label">// TEXNOLOGIYALAR</div>
+      <h2 class="sec-title">Mening Stack'im</h2>
+      <div class="sec-line cen"></div>
+    </div>
+    <p class="skills-info rv">Kerakli texnologiya ustiga bosing</p>
+    <div class="skills-grid" id="sk-grid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <div style="text-align:center" class="rv">
+      <div class="sec-label">// LOYIHALARIM</div>
+      <h2 class="sec-title">Ishlarim</h2>
+      <div class="sec-line cen"></div>
+    </div>
+    <div class="filter-bar rv" id="filter-bar">
+      <button class="filter-btn active" data-f="all">Hammasi</button>
+      <button class="filter-btn" data-f="frontend">Frontend</button>
+      <button class="filter-btn" data-f="backend">Backend</button>
+      <button class="filter-btn" data-f="ml">ML/AI</button>
+      <button class="filter-btn" data-f="3d">3D</button>
+    </div>
+    <div class="proj-grid" id="proj-grid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <div style="text-align:center" class="rv">
+      <div class="sec-label">// XIZMATLAR</div>
+      <h2 class="sec-title">Nima qilaman?</h2>
+      <div class="sec-line cen"></div>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card rv">
+        <div class="svc-icon" style="background:#a78bfa;"><i class="fas fa-code"></i></div>
+        <div class="svc-title">Veb-Dasturlash</div>
+        <p class="svc-desc">Zamonaviy veb-saytlar va ilovalar. React, Next.js, Node.js.</p>
+      </div>
+      <div class="svc-card rv">
+        <div class="svc-icon" style="background:#818cf8;"><i class="fas fa-brain"></i></div>
+        <div class="svc-title">ML / Data Science</div>
+        <p class="svc-desc">Machine learning modellari, NLP va data analytics. TensorFlow, Pandas.</p>
+      </div>
+      <div class="svc-card rv">
+        <div class="svc-icon" style="background:#6366f1;"><i class="fas fa-cube"></i></div>
+        <div class="svc-title">3D Veb Saytlar</div>
+        <p class="svc-desc">Three.js va WebGL orqali interaktiv 3D tajribalar yaratish.</p>
+      </div>
+      <div class="svc-card rv">
+        <div class="svc-icon" style="background:#8b5cf6;"><i class="fas fa-palette"></i></div>
+        <div class="svc-title">UI/UX Dizayn</div>
+        <p class="svc-desc">Foydalanuvchi uchun qulay interfeys dizaynlari. Figma asosida.</p>
+      </div>
+      <div class="svc-card rv">
+        <div class="svc-icon" style="background:#7c3aed;"><i class="fab fa-telegram"></i></div>
+        <div class="svc-title">Telegram Botlar</div>
+        <p class="svc-desc">Aqlli Telegram botlari. Python aiogram va Node.js bilan.</p>
+      </div>
+      <div class="svc-card rv">
+        <div class="svc-icon" style="background:#a78bfa;"><i class="fas fa-chart-line"></i></div>
+        <div class="svc-title">Data Analytics</div>
+        <p class="svc-desc">Biznes ma'lumotlarini tahlil va vizualizatsiya. Pandas, Matplotlib.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <div style="text-align:center" class="rv">
+      <div class="sec-label">// BOG'LANISH</div>
+      <h2 class="sec-title">Aloqa</h2>
+      <div class="sec-line cen"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="rv-l">
+        <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:.8rem;">Birgalikda ishlaylik!</h3>
+        <p class="contact-text">Sizda g'oya bormi? Menga yozing!</p>
+        <div class="ci"><div class="ci-icon"><i class="fas fa-envelope" style="color:var(--accent);font-size:.8rem;"></i></div><div><div class="ci-label">EMAIL</div><div class="ci-val">cmonodir@gmail.com</div></div></div>
+        <div class="ci"><div class="ci-icon"><i class="fas fa-phone" style="color:var(--accent);font-size:.8rem;"></i></div><div><div class="ci-label">TELEFON</div><div class="ci-val">+998 94 866 01 05</div></div></div>
+        <div class="ci"><div class="ci-icon"><i class="fas fa-map-marker-alt" style="color:var(--accent);font-size:.8rem;"></i></div><div><div class="ci-label">JOYLASHUV</div><div class="ci-val">Toshkent, O'zbekiston</div></div></div>
+        <div class="socials">
+          <a href="https://t.me/Azikbo" target="_blank" class="soc-btn"><i class="fab fa-telegram"></i></a>
+          <a href="https://instagram.com/Azizbek_aep" target="_blank" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="mailto:cmonodir@gmail.com" class="soc-btn"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="rv-r">
+        <div class="form-card" id="form-card">
+          <form onsubmit="handleSubmit(event)">
+            <div class="fg"><label class="fl">ISMINGIZ</label><input type="text" class="fi" placeholder="Ismingiz" name="name" required></div>
+            <div class="fg"><label class="fl">EMAIL</label><input type="email" class="fi" placeholder="cmonodir@gmail.com" name="email" required></div>
+            <div class="fg"><label class="fl">XABAR</label><textarea class="fi" name="message" placeholder="Xabaringizni yozing..." required></textarea></div>
+            <button type="submit" class="btn btn-fill" style="width:100%;justify-content:center;" id="sub-btn"><span>Yuborish</span><i class="fas fa-paper-plane"></i></button>
+            <div class="form-ok" id="form-ok">✓ Xabar yuborildi!</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="ft-inner">
+      <div><div class="ft-brand">Azizbek To'raqulov</div><div class="ft-copy">© 2025</div></div>
+      <div class="socials">
+        <a href="https://t.me/Azikbo" target="_blank" class="soc-btn"><i class="fab fa-telegram"></i></a>
+        <a href="https://instagram.com/Azizbek_aep" target="_blank" class="soc-btn"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:cmonodir@gmail.com" class="soc-btn"><i class="fas fa-envelope"></i></a>
+      </div>
+      <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="btn btn-out" style="padding:.5rem 1rem;font-size:.75rem;"><i class="fas fa-arrow-up"></i> Yuqoriga</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
